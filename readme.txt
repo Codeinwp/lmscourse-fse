@@ -16,6 +16,13 @@ LMSCourse FSE is distributed under the terms of the GNU GPLv2 or later
 
 == Changelog ==
 
+##### [Version 1.0.5](https://github.com/Codeinwp/lmscourse-fse/compare/v1.0.4...v1.0.5) (2026-12-17)
+
+- Updated dependencies
+
+
+
+
 ##### [Version 1.0.4](https://github.com/Codeinwp/lmscourse-fse/compare/v1.0.3...v1.0.4) (2026-11-16)
 
 - Enhanced security
